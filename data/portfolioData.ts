@@ -104,3 +104,37 @@ export const portfolioData = [
     text: "A landing page for a non-profit organization",
   },
 ];
+export const designPortfolioData = [
+  {
+    name: "SEO Youtube Thumbnail",
+    link: "https://canva.link/irchua5s25950ls",
+    app: "canva",
+    type: "thumbnail",
+    img: "/Youtube Thumbnail.png",
+    text: "A thumbnail for a Youtube video on SEO",
+  },
+  {
+    name: "Youtube Thumbnail",
+    link: "https://canva.link/jjt4hsnk6jvw6ws",
+    app: "canva",
+    type: "thumbnail",
+    img: "/1OK_Month Design Guide.png",
+    text: "Thumbnail for a Youtube video on Leveling up in 1 month",
+  },
+  {
+    name: "Brand Post",
+    link: "https://canva.link/5emosht59969q9d",
+    app: "canva",
+    type: "carousel",
+    img: "/Carousel Post.png",
+    text: "A Carousel post for a brand",
+  },
+  {
+    name: "Brand Kit",
+    link: "https://canva.link/5emosht59969q9d",
+    app: "canva",
+    type: "brand kit",
+    img: "/Elementor Kit.png",
+    text: "A brand kit for a digital agency",
+  },
+];

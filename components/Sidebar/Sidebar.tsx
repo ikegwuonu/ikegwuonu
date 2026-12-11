@@ -62,7 +62,7 @@ const Sidebar = () => {
       <p className="text-lg font-bold">Juliet Ikegwuonu</p>
       <p>Software Developer</p>
 
-      <div className="socials-div">
+      <div className="socials-div ">
         {socials.map((social) => (
           <Link key={social.name} target="_blank" href={social.href}>
             <Image

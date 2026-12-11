@@ -41,3 +41,28 @@ export const experience = [
     ],
   },
 ];
+type ExperienceT = {
+  company: string;
+  role: string;
+  points: (
+    | string
+    | {
+        title: string;
+        subPoints: string[];
+      }
+  )[];
+}[];
+
+export const designExperience: ExperienceT = [
+  {
+    company: "Freelance",
+    role: "Graphics Designer",
+    points: [
+      "Created visually appealing designs for web and print media",
+      "Developed branding materials including logos, business cards, and social media graphics",
+      "Collaborated with clients to understand their design needs and deliver high-quality solutions",
+      "Utilized Adobe Creative Suite and other design tools to produce professional designs",
+      "Implemented design best practices to ensure consistency and brand alignment across all projects",
+    ],
+  },
+];

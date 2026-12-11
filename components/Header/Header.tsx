@@ -9,17 +9,17 @@ import Image from "next/image";
 
 const pages = [
   { name: "Home", icon: "/Vector.png", path: "/" },
-  { name: "Resume", icon: "/resume icon.png", path: "/resume" },
-  { name: "Portfolio", icon: "/work icon.svg", path: "/portfolio" },
-  { name: "Contact", icon: "/contact icon.svg", path: "/contact" },
+  { name: "Resume", icon: "/resume icon.png", path: "/dev/resume" },
+  { name: "Portfolio", icon: "/work icon.svg", path: "/dev/portfolio" },
+  { name: "Contact", icon: "/contact icon.svg", path: "/dev/contact" },
 ];
 
 const Header = () => {
   const pathname = usePathname();
   const { toggleSidebar } = useSidebarStore();
   const isActive = (path: string) => {
-    if (path === "/") {
-      return pathname === "/";
+    if (path === "/" || path === "/dev") {
+      return pathname === "/" || pathname === "/dev";
     }
     return pathname.startsWith(path);
   };
