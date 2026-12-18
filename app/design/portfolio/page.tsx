@@ -1,30 +1,38 @@
 "use client";
 import React, { useState } from "react";
 import "./Portfolio.css";
-import { designPortfolioData, portfolioData } from "@/data/portfolioData";
+import {
+  designPortfolioData,
+  DesignPortfolioMenuType,
+} from "@/data/portfolioData";
 import Image from "next/image";
 import Link from "next/link";
 
 // Create an array of filter buttons
-const filterOptions = [
+const filterOptions: { label: string; value: DesignPortfolioMenuType }[] = [
   { label: "All", value: "All" },
-  // { label: "Canva", value: "canva" },
-  // { label: "Figma", value: "figma" },
-  // { label: "Photoshop", value: "photoshop" },
-  // { label: "Illustrator", value: "illustrator" },
+  { label: "Ads", value: "ads" },
+  { label: "Business Card", value: "business card" },
+  { label: "Brand Kit", value: "brand kit" },
+  { label: "Carousel", value: "carousel" },
+  { label: "Flyer", value: "flyer" },
+  { label: "Journal", value: "journal" },
+  { label: "Label", value: "label" },
+  { label: "Poster", value: "poster" },
+  { label: "Thumbnail", value: "thumbnail" },
 ];
 
 const Portfolio = () => {
-  const [menuProducts, setMenuProducts] = useState(portfolioData);
+  const [menuProducts, setMenuProducts] = useState(designPortfolioData);
   const [active, setActive] = useState("All");
 
-  const filter = (framework: string) => {
+  const filter = (framework: DesignPortfolioMenuType) => {
     setActive(framework);
     if (framework === "All") {
-      setMenuProducts(portfolioData);
+      setMenuProducts(designPortfolioData);
     } else {
       setMenuProducts(
-        portfolioData.filter((portfolio) => portfolio.framework === framework),
+        designPortfolioData.filter((portfolio) => portfolio.type === framework),
       );
     }
   };
@@ -55,7 +63,7 @@ const Portfolio = () => {
       </div>
 
       <div className="portfolio-list">
-        {designPortfolioData.map((portfolio, index) => (
+        {menuProducts.map((portfolio, index) => (
           <Link href={portfolio.link} className="portfolio" key={index}>
             <Image
               src={portfolio.img}

@@ -104,10 +104,103 @@ export const portfolioData = [
     text: "A landing page for a non-profit organization",
   },
 ];
-export const designPortfolioData = [
+export type DesignPortfolioMenuType =
+  | "All"
+  | "label"
+  | "poster"
+  | "journal"
+  | "business card"
+  | "ads"
+  | "flyer"
+  | "thumbnail"
+  | "carousel"
+  | "brand kit";
+export interface DesignPortfolioDataI {
+  name: string;
+  link: string;
+  app: "canva" | "photoshop" | "figma";
+  type:
+    | "label"
+    | "poster"
+    | "journal"
+    | "business card"
+    | "ads"
+    | "flyer"
+    | "thumbnail"
+    | "carousel"
+    | "brand kit";
+  img: string;
+  text: string;
+}
+export const designPortfolioData: DesignPortfolioDataI[] = [
+  {
+    name: "Face Serum",
+    link: "https://canva.link/gwm2c84q0i8n9jz",
+    app: "canva",
+    type: "ads",
+    img: "/Face Serum.png",
+    text: "A flyer for a face serum brand",
+  },
+  {
+    name: "Ebere Cham",
+    link: "https://canva.link/cw79brjtb77o7fm",
+    app: "canva",
+    type: "poster",
+    img: "/EBERE CHAM.png",
+    text: "A poster for a skincare brand",
+  },
+  {
+    name: "Wedding Invitation",
+    link: "https://canva.link/tvu61q4pgwcvbzy",
+    app: "canva",
+    type: "poster",
+    img: "/Wedding Invitation.png",
+    text: "A wedding invitation for a couple",
+  },
+  {
+    name: "Daily Grace",
+    link: "https://canva.link/9wod7uh31ww54ba",
+    app: "canva",
+    type: "journal",
+    img: "/My Journal.png",
+    text: "A Journal for Christians",
+  },
+  {
+    name: "Artistic Edge",
+    link: "https://canva.link/qmyx7hqyqtihbnt",
+    app: "canva",
+    type: "business card",
+    img: "/Artistic edge.png",
+    text: "A business card for a creative agency",
+  },
+  {
+    name: "Sterling Wealth Advisory",
+    link: "https://canva.link/gwm2c84q0i8n9jz",
+    app: "canva",
+    type: "business card",
+    img: "/STERLING.png",
+    text: "A flyer for a wealth advisory brand",
+  },
+
+  {
+    name: "Fresh Beet Juice",
+    link: "https://canva.link/9iohohof4r1qpqg",
+    app: "canva",
+    type: "flyer",
+    img: "/JUICE.png",
+    text: "A label for a fresh juice brand",
+  },
+  {
+    name: "Tea Tree Oil",
+    link: "https://canva.link/8ur92tfcw2pvswy",
+    app: "canva",
+    type: "flyer",
+    img: "/Tea Tree Oil.png",
+    text: "A flyer for a tea tree oil brand",
+  },
   {
     name: "SEO Youtube Thumbnail",
-    link: "https://canva.link/irchua5s25950ls",
+    link: "https://canva.link/x4gy1i1q09s99uk",
     app: "canva",
     type: "thumbnail",
     img: "/Youtube Thumbnail.png",
@@ -115,7 +208,7 @@ export const designPortfolioData = [
   },
   {
     name: "Youtube Thumbnail",
-    link: "https://canva.link/jjt4hsnk6jvw6ws",
+    link: "https://canva.link/feo6bqriub18ox9",
     app: "canva",
     type: "thumbnail",
     img: "/1OK_Month Design Guide.png",
@@ -130,11 +223,27 @@ export const designPortfolioData = [
     text: "A Carousel post for a brand",
   },
   {
+    name: "HeadPhone",
+    link: "https://canva.link/lej8jku4kkm8s8b",
+    app: "canva",
+    type: "ads",
+    img: "/Headphone.png",
+    text: "A flyer for a headphone brand",
+  },
+  {
     name: "Brand Kit",
     link: "https://canva.link/5emosht59969q9d",
     app: "canva",
     type: "brand kit",
     img: "/Elementor Kit.png",
     text: "A brand kit for a digital agency",
+  },
+  {
+    name: "Ebere Cham Label",
+    link: "https://canva.link/l4h4fnrocribfz4",
+    app: "canva",
+    type: "label",
+    img: "/EBERE CHAM Label.png",
+    text: "A label for a skincare brand",
   },
 ];
